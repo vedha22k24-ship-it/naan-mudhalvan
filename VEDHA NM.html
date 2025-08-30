@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Costume Designer Portfolio</title>
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #f5f5f5;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #222;
+      color: #fff;
+      padding: 20px 10%;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      margin-top: 5px;
+    }
+
+    nav {
+      margin-top: 15px;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 50px 10%;
+    }
+
+    section h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #444;
+      border-bottom: 3px solid #ff6f61;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    .about, .skills, .contact {
+      background: #fff;
+      margin-bottom: 30px;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+
+    .portfolio-gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .portfolio-gallery img {
+      width: 100%;
+      border-radius: 10px;
+      transition: transform 0.3s;
+    }
+
+    .portfolio-gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    ul li {
+      margin: 10px 0;
+    }
+
+    footer {
+      text-align: center;
+      background: #222;
+      color: #fff;
+      padding: 15px;
+      margin-top: 20px;
+    }
+
+    button {
+      background: #ff6f61;
+      border: none;
+      padding: 10px 20px;
+      color: #fff;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-top: 10px;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #e0554c;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>🎭 Costume Designer Portfolio</h1>
+    <p>By [Your Name] | Fashioning Characters with Style & Story</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>Hello! I’m [Your Name], a passionate costume designer specializing in bringing characters to life through fashion. 
+       I design for theatre, film, and events. My work combines creativity, fabric knowledge, and storytelling to 
+       create costumes that truly represent the spirit of the character.</p>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section id="portfolio">
+    <h2>My Work</h2>
+    <div class="portfolio-gallery">
+      <img src="costume1.jpg" alt="Costume Design 1">
+      <img src="costume2.jpg" alt="Costume Design 2">
+      <img src="costume3.jpg" alt="Costume Design 3">
+      <img src="costume4.jpg" alt="Costume Design 4">
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills">
+    <h2>Skills & Tools</h2>
+    <ul>
+      <li>🎨 Sketching & Illustrations</li>
+      <li>🧵 Sewing & Tailoring</li>
+      <li>🖌️ Fabric Painting & Embroidery</li>
+      <li>💻 Digital Design (Photoshop, Illustrator, Clo3D)</li>
+      <li>📚 Costume History Knowledge</li>
+    </ul>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <p>If you’d like to collaborate or see more of my work, feel free to reach out!</p>
+    <p>Email: <strong>yourname@email.com</strong></p>
+    <p>Instagram: <strong>@yourhandle</strong></p>
+    <button onclick="showThanks()">Say Hello 👋</button>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Costume Designer Portfolio | Designed by [Your Name]</p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    function showThanks() {
+      alert("Thank you for visiting my portfolio! ✨");
+    }
+  </script>
+
+</body>
+</html>
